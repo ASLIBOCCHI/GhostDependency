@@ -1,0 +1,39 @@
+{
+  "schema": "ghostdependency-evaluation-03-gpt-only-preparation/1",
+  "version": "held-out-gpt-v1",
+  "benchmarkFreezeSha256": "553d1cfe9ec7467968b9a229cde3710357cdde329b3a7ab33552d8eb92cca19b",
+  "historicalComparison": {
+    "experimentId": "evaluation-02",
+    "model": "zr/deepseek-v4.1-flash",
+    "family": "DeepSeek",
+    "runTreeSha256": "d3ce15961c648142c46627bba7c4597f3552814ef796829a80a332e2a2b2c9de"
+  },
+  "originalPreparationSha256": "ad49f56e7f1710db0bc6e4668c789bde3f2a3ae51157663e3ada402b4c138599",
+  "pilotPreparationSha256": "83cbfc2cd7f01798d12165150dbb2bf986c5fb6b785efd53276b4ca901620d78",
+  "pilotSummarySha256": "baf7cd271b27a271e9a286de78a748a5436a195073154e0544830b0a8a08aba8",
+  "pilotTreeSha256": "b86d8854090f695238f7edca058f64269811d9e63f45b6d3dccea2d057dbfe9f",
+  "runtime": "v26.13.1",
+  "analysis": {
+    "seed": 20261221,
+    "draws": 10000,
+    "unit": "application-family"
+  },
+  "candidateFilesVerified": 20,
+  "freezeFilesVerified": 41,
+  "plans": {
+    "held-out": "a45817dc7acc8c149c0ee0b988f718e8982c69fef7eed4e26386283c48927fb7"
+  },
+  "sources": {
+    "evaluation-03/held-out-gpt-v1/design.mjs": "3bd64a3fc5e4026e3db44b39066cbf287756c8c964e74f5e5592eca3cde2641a",
+    "evaluation-03/held-out-gpt-v1/execute.mjs": "1b841be37ea18c720b7c5ec71e3271b2df639e0dad10ed248b8446602d0c633b",
+    "evaluation-03/held-out-gpt-v1/monitor.mjs": "4734a519aaaaf1acff2f43767dfe490cafc97e92c69d6703c792a687248e1f68",
+    "evaluation-03/held-out-gpt-v1/reports.mjs": "b1bcc399c0f2a253cc8dd8fdd140fadff83cc45a149d6711c62626dd85b02cb2",
+    "evaluation-03/held-out-gpt-v1/run.mjs": "de5f55449487d1c7a019e7b78842cf05bc1bdcb01964e28be6155f6d6a377f8b",
+    "tests/evaluation-03-held-out-gpt.test.mjs": "3c1d7a661b3b0d5e9085267635924fd4ddcd8739a22087e4120ed22159ac9c8e",
+    "reports/EVALUATION_03_GPT_ONLY_PROTOCOL_AMENDMENT_V1.md": "5394889d099f466d218408b1ce4cf936edd936de454706056d2fef7b22f564fd",
+    "reports/EVALUATION_03_GPT_ONLY_STATISTICAL_ANALYSIS.md": "498136b86040d5646705ca91157d6c213ac6701f79ac94bee6009de6067c0b2a",
+    "reports/EVALUATION_03_GPT_ONLY_LIMITATIONS.md": "3d3823ea2498cf7fbb8e8aab16c9089ad44659a7729283a9ce563d552550e7cb",
+    "reports/EVALUATION_03_GLM_EXCLUSION.md": "468661ab60fb20377d212b7b469cde972a21175c9d44e1ee08e236e5abed64e6",
+    "reports/EVALUATION_03_PILOT_02_GPT_SUMMARY.json": "b6a36aab7493e12f7ba9aed20b8f8a899703f3e727a43fcb6a274e6cc165cd9c"
+  }
+}

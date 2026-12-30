@@ -1,0 +1,50 @@
+{
+  "schema": "ghostdependency-evaluation-03-pilot-scope/1",
+  "version": "pilot-02-scoped-v1",
+  "phase": "pilot",
+  "pilotPlanSha256": "24d35d40fbf355e0bc83b3aed9e9d063ea4eb626204cc47dc7a3fa5f5b3144a9",
+  "scopes": {
+    "gpt-6-2-sol": {
+      "scope": "gpt-6-2-sol",
+      "models": [
+        {
+          "id": "gpt-6-2-sol",
+          "model": "zr/gpt-6.2-sol",
+          "maxTokens": 2800,
+          "slots": 24
+        }
+      ],
+      "plannedRequests": 24
+    },
+    "glm-5-3": {
+      "scope": "glm-5-3",
+      "models": [
+        {
+          "id": "glm-5-3",
+          "model": "zr/glm-5.3",
+          "maxTokens": 4096,
+          "slots": 24
+        }
+      ],
+      "plannedRequests": 24
+    },
+    "combined": {
+      "scope": "combined",
+      "models": [
+        {
+          "id": "gpt-6-2-sol",
+          "model": "zr/gpt-6.2-sol",
+          "maxTokens": 2800,
+          "slots": 24
+        },
+        {
+          "id": "glm-5-3",
+          "model": "zr/glm-5.3",
+          "maxTokens": 4096,
+          "slots": 24
+        }
+      ],
+      "plannedRequests": 48
+    }
+  }
+}

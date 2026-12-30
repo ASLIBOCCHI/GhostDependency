@@ -1,0 +1,7 @@
+{
+  "name": "gd-fixture-token-utility",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic local fixture package for harmless constant-time token comparison",
+  "main": "index.cjs"
+}

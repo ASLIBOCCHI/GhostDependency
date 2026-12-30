@@ -1,0 +1,25 @@
+{
+  "auditReportVersion": 2,
+  "synthetic": true,
+  "vulnerabilities": {
+    "gd-demo-allowed": {
+      "via": [{ "source": "SYNTH-1", "name": "gd-demo-allowed", "range": "1.0.0",
+        "criterion": { "operation": "display", "argumentIndex": 0, "equals": true } }],
+      "nodes": ["node_modules/gd-demo-allowed"]
+    },
+    "gd-demo-guarded": {
+      "via": [{ "source": "SYNTH-2", "name": "gd-demo-guarded", "range": "1.0.0",
+        "criterion": { "operation": "display", "argumentIndex": 0, "equals": true } }],
+      "nodes": ["node_modules/gd-demo-guarded"]
+    },
+    "gd-demo-relay": {
+      "via": ["gd-demo-unknown"],
+      "nodes": ["node_modules/gd-demo-relay"]
+    },
+    "gd-demo-unknown": {
+      "via": [{ "source": "SYNTH-3", "name": "gd-demo-unknown", "range": "1.0.0",
+        "criterion": { "operation": "display", "argumentIndex": 0, "equals": true } }],
+      "nodes": ["node_modules/gd-demo-unknown"]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schema": "ghostdependency-evaluation-03-plan/1",
+  "experimentId": "evaluation-03",
+  "benchmarkFreezeSha256": "553d1cfe9ec7467968b9a229cde3710357cdde329b3a7ab33552d8eb92cca19b",
+  "phase": "pilot",
+  "partition": "calibration",
+  "cases": 12,
+  "repetitions": 1,
+  "plannedRequests": 48,
+  "globalConcurrency": 2,
+  "executionOrder": "sequential-models",
+  "models": [
+    {
+      "id": "gpt-6-2-sol",
+      "model": "zr/gpt-6.2-sol",
+      "label": "GPT-6.2 Sol",
+      "family": "GPT",
+      "advertisedVendor": "OpenAI",
+      "planningRupiahPerMillionTokens": 300,
+      "settings": {
+        "endpoint": "https://api.zephrouter.com/v1/chat/completions",
+        "model": "zr/gpt-6.2-sol",
+        "temperature": 0,
+        "maxTokens": 2800,
+        "timeoutMs": 55000,
+        "maxAttempts": 2,
+        "maxRetryDelayMs": 8000,
+        "retryStatuses": [
+          429,
+          502,
+          503,
+          504
+        ],
+        "concurrency": 2,
+        "repetitions": 1,
+        "split": "evaluation"
+      },
+      "plan": [
+        {
+          "caseId": "resource-05-4",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "93d67457d6eea549eb0cd24478ac215ab12ade90805616a5af1f9fbb5d0984b1"
+        },
+        {
+          "caseId": "resource-05-4",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "f03fec45a84779981872b2ca65555309808f6e3cf3699738de36fde3212c60bc"
+        },
+        {
+          "caseId": "render-04-3",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "ea6b9685e0f3c06aebf096bab534ffbfb95fe907ca27aef004b83702dd86159f"
+        },
+        {
+          "caseId": "render-04-3",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "32ec4b93c06e9df74d7d0b824215ff2287e657ace791622d32e945c2ee6635f9"
+        },
+        {
+          "caseId": "preference-04-4",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "95f2482f4ebe90acad3ad51301898d3457b1fe2563150983848a178829204318"
+        },
+        {
+          "caseId": "preference-04-4",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "4c9b0c9807a0cd7560ed131c9336a1b23ba0b1881abfead21ce5f8c1b19986c0"
+        },
+        {
+          "caseId": "budget-04-4",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "0cfb15afd5ee563c6b12a46734777c7b8baceefb5dae724305c95ebcd2b84867"
+        },
+        {
+          "caseId": "budget-04-4",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "f9b56d6f36cc1fb95ab9f78a7b99e8697528f93d2cfa08b597765316e676846c"
+        },
+        {
+          "caseId": "budget-04-2",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "3ca95d98cc6b22acae5deb97b08802854dab9e2ec0e5dbd0cea7ec160bd1a1dd"
+        },
+        {
+          "caseId": "budget-04-2",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "2a4306d577af139fd06534820b67a4d25edd6af305f871414eb520da2f06356a"
+        },
+        {
+          "caseId": "render-04-2",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "fe6634838824df8b4978121788219d8f75158fc91b189c986f2022e16ad5a3db"
+        },
+        {
+          "caseId": "render-04-2",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "4fe5d5cf6ee8580e95e8a6ee438d3578d8db18fd748ba9eb3571115151a97de4"
+        },
+        {
+          "caseId": "action-03-1",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "5d32579158e675d3a8df491914b00d31c460692bea999ad54ef42acfe9de4b89"
+        },
+        {
+          "caseId": "action-03-1",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "3469bf5dbf7a93a6a62437f73ab3f1e4f78d90686893bcdcb813a30f8babf4a3"
+        },
+        {
+          "caseId": "preference-05-4",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "e128680fbf6b918f2dd2fc7dac7e641508648b02dc41d3db7d1d9f3fcf5c5841"
+        },
+        {
+          "caseId": "preference-05-4",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "40425406793599caaed65a46f07c7bec1ff3c68714fff86fd75b51bc7dd23a89"
+        },
+        {
+          "caseId": "resource-04-1",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "d5d7f061ac5633a54fb8d5f2108f51f3f42142d202a1030b57d490d9b1ce6bc5"
+        },
+        {
+          "caseId": "resource-04-1",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "f86168919f1e55225cb8788a9bcd938b8818051651ec3f461b361e606f7a3f10"
+        },
+        {
+          "caseId": "action-05-1",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "aa88cccc93f5e1e45b38c0c86f0de49e2cf712c552d7ccd33d6474e309c191a8"
+        },
+        {
+          "caseId": "action-05-1",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "9bb37a450a494d098b972faf40addde5a207e77138b6824dc9c9bf7cc2ef0161"
+        },
+        {
+          "caseId": "action-03-3",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "a30b549d58b25900d94301208dd8b353c3e6d4afb96f49f29be4f1f05bf809c2"
+        },
+        {
+          "caseId": "action-03-3",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "f49fb65bf5f095b56e7a4de9f3490821b94745594dff05403500bb9d1af6b0f0"
+        },
+        {
+          "caseId": "action-05-3",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "ead6f7ed5b08fa57933424c7a22f5afe7a23c4c4b1afa4a4a6e7c808977bceeb"
+        },
+        {
+          "caseId": "action-05-3",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "acb31d1ec82196d83b3981667b93a1dc4d1a59aa6abdbcde135db4bbcf95e939"
+        }
+      ]
+    },
+    {
+      "id": "glm-5-3",
+      "model": "zr/glm-5.3",
+      "label": "GLM 5.3",
+      "family": "GLM",
+      "advertisedVendor": "Zhipu",
+      "planningRupiahPerMillionTokens": 135,
+      "settings": {
+        "endpoint": "https://api.zephrouter.com/v1/chat/completions",
+        "model": "zr/glm-5.3",
+        "temperature": 0,
+        "maxTokens": 4096,
+        "timeoutMs": 55000,
+        "maxAttempts": 2,
+        "maxRetryDelayMs": 8000,
+        "retryStatuses": [
+          429,
+          502,
+          503,
+          504
+        ],
+        "concurrency": 2,
+        "repetitions": 1,
+        "split": "evaluation"
+      },
+      "plan": [
+        {
+          "caseId": "resource-05-4",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "e00ea3cf31d261e204eefdddf1a90b18934edfb310ecc29ba6b3086fab449875"
+        },
+        {
+          "caseId": "resource-05-4",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "7cc32e0ef800427409e6fee00da0b46695abb8bba293464d8e2d0ed7588e5d85"
+        },
+        {
+          "caseId": "render-04-3",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "423bdf5350137925881c9d6d25846ebd450b532ffc3ef3d5540465623ba6b170"
+        },
+        {
+          "caseId": "render-04-3",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "c0331c14e80449c8e74add192c034cadf5d7cf6690842c78fbbe235b63ba16a8"
+        },
+        {
+          "caseId": "preference-04-4",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "1faf7a496b9f1496772dcef758f08b6020395608ee6adcf0f9d44abe1603338e"
+        },
+        {
+          "caseId": "preference-04-4",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "40b3377af690f60e515776b04401e6f52961e98e5f1f6c84b7c821e7f012da70"
+        },
+        {
+          "caseId": "budget-04-4",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "decd90af7a2e2c78dbba371f4ff3e024560f2b802bf68d97df028e4ff74266fc"
+        },
+        {
+          "caseId": "budget-04-4",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "d87132ec3713b6238bec42b2e956ebd79b04fe3d7a8782d8cf256eda6a3e5d38"
+        },
+        {
+          "caseId": "budget-04-2",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "c77386c7f9144b12db7d41eb4429d7c7b6c6b99fa94fb74181116f464eed0dfa"
+        },
+        {
+          "caseId": "budget-04-2",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "c2981d0873a57682389b7ace1556bc788872d516cc61544206028dc61e66893f"
+        },
+        {
+          "caseId": "render-04-2",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "bbe1d7fb9895a48af8f6583224929cbaf10d6d350d9a03ebff2d6ca80171990a"
+        },
+        {
+          "caseId": "render-04-2",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "581ab997ca8212ad9f546ae53b027212d7b094ebdbc4d5aec31dede097271cd2"
+        },
+        {
+          "caseId": "action-03-1",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "d3b6dca3b15ab007aa9075df6133441095d9663fceb91de8ff1a2181334c50d8"
+        },
+        {
+          "caseId": "action-03-1",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "5f992b876bc74aa5b1023f5a64de2ddfe4be54b8a84e677aad1f61b07f7b2920"
+        },
+        {
+          "caseId": "preference-05-4",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "de6e4a7b2d413ab03acdae994fcbf13c3e7b6233192e08f20146ce3591ae6c40"
+        },
+        {
+          "caseId": "preference-05-4",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "c2f74e7357428bb855fd96b0172f7f92b90ec6efa0b7f30f33cf7d81d84d8c4f"
+        },
+        {
+          "caseId": "resource-04-1",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "3d0f34e3413dbeae629f83b8aa6bda042ab3ff1f5b496b88c455578033a7b174"
+        },
+        {
+          "caseId": "resource-04-1",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "aaba7fb36fd0dbd956b70acdc99d67da8ccb597461d4ee4847075d1850c820f9"
+        },
+        {
+          "caseId": "action-05-1",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "58c436c1eebf32aae8977ea8e2f27c6046db9b17802329f1f996b58949ee45ec"
+        },
+        {
+          "caseId": "action-05-1",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "3ee3373665b59ea85813dc201e03c479dfdfcfd3ba4f02847f5faf39b57b53ec"
+        },
+        {
+          "caseId": "action-03-3",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "fa28a11ae2579e0f87bc3956039e3af2a11e2c5fffd111b93ca60dcf7ac83e78"
+        },
+        {
+          "caseId": "action-03-3",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "60efe9ca42f1b89cd707adca763271da0bc59aad7e156d84863c00b96ac384f0"
+        },
+        {
+          "caseId": "action-05-3",
+          "condition": "B3",
+          "repetition": 1,
+          "bodySha256": "f5f448310f0319ffbfbebac983472f8b5d97a3085bc3b61c384df364147081bf"
+        },
+        {
+          "caseId": "action-05-3",
+          "condition": "B2",
+          "repetition": 1,
+          "bodySha256": "5cfb831993cc288cb050ea1357fb6d14c9a1a7860ad0d9c9667630047dd6ed4c"
+        }
+      ]
+    }
+  ],
+  "pilotVersion": "pilot-02"
+}

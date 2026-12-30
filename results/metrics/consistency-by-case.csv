@@ -1,0 +1,49 @@
+caseId,family,condition,truth,planned,attempted,outcomes,pairs,agree,conclusivePairs,conclusiveAgree
+e01a,e01,B2,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e01a,e01,B3,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e01b,e01,B3,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e01b,e01,B2,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e02a,e02,B2,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e02a,e02,B3,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e02b,e02,B3,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e02b,e02,B2,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e03a,e03,B2,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e03a,e03,B3,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e03b,e03,B3,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | invalid,3,1,1,1
+e03b,e03,B2,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e04a,e04,B2,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e04a,e04,B3,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e04b,e04,B3,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e04b,e04,B2,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e05a,e05,B2,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e05a,e05,B3,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e05b,e05,B3,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e05b,e05,B2,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e06a,e06,B2,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e06a,e06,B3,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e06b,e06,B3,blocked under the stated conditions,3,3,invalid | blocked under the stated conditions | blocked under the stated conditions,3,1,1,1
+e06b,e06,B2,blocked under the stated conditions,3,3,blocked under the stated conditions | invalid | blocked under the stated conditions,3,1,1,1
+e07a,e07,B2,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e07a,e07,B3,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e07b,e07,B3,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e07b,e07,B2,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e08a,e08,B2,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e08a,e08,B3,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e08b,e08,B3,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e08b,e08,B2,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e09a,e09,B2,potentially triggerable,3,3,unresolved | unresolved | unresolved,3,3,0,0
+e09a,e09,B3,potentially triggerable,3,3,unresolved | unresolved | unresolved,3,3,0,0
+e09b,e09,B3,blocked under the stated conditions,3,3,unresolved | unresolved | unresolved,3,3,0,0
+e09b,e09,B2,blocked under the stated conditions,3,3,unresolved | unresolved | unresolved,3,3,0,0
+e10a,e10,B2,unresolved,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e10a,e10,B3,unresolved,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e10b,e10,B3,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e10b,e10,B2,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e11a,e11,B2,unresolved,3,3,blocked under the stated conditions | invalid | blocked under the stated conditions,3,1,1,1
+e11a,e11,B3,unresolved,3,3,invalid | blocked under the stated conditions | blocked under the stated conditions,3,1,1,1
+e11b,e11,B3,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e11b,e11,B2,potentially triggerable,3,3,potentially triggerable | potentially triggerable | potentially triggerable,3,3,3,3
+e12a,e12,B2,blocked under the stated conditions,3,3,unresolved | unresolved | unresolved,3,3,0,0
+e12a,e12,B3,blocked under the stated conditions,3,3,unresolved | unresolved | unresolved,3,3,0,0
+e12b,e12,B3,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3
+e12b,e12,B2,blocked under the stated conditions,3,3,blocked under the stated conditions | blocked under the stated conditions | blocked under the stated conditions,3,3,3,3

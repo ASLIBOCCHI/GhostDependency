@@ -1,0 +1,39 @@
+{
+  "schema": "ghostdependency-evaluation-03-registry/1",
+  "provider": "ZephRouter",
+  "benchmarkFreezeSha256": "553d1cfe9ec7467968b9a229cde3710357cdde329b3a7ab33552d8eb92cca19b",
+  "historicalComparison": {
+    "experimentId": "evaluation-02",
+    "model": "zr/deepseek-v4.1-flash",
+    "family": "DeepSeek",
+    "runTreeSha256": "d3ce15961c648142c46627bba7c4597f3552814ef796829a80a332e2a2b2c9de"
+  },
+  "additionalModels": [
+    {
+      "id": "gpt-6-2-sol",
+      "model": "zr/gpt-6.2-sol",
+      "label": "GPT-6.2 Sol",
+      "family": "GPT",
+      "advertisedVendor": "OpenAI",
+      "planningRupiahPerMillionTokens": 300,
+      "catalog": "https://zephrouter.com/model/gpt-6-2-sol/"
+    },
+    {
+      "id": "glm-5-3",
+      "model": "zr/glm-5.3",
+      "label": "GLM 5.3",
+      "family": "GLM",
+      "advertisedVendor": "Zhipu",
+      "planningRupiahPerMillionTokens": 135,
+      "catalog": "https://zephrouter.com/model/glm-5-3/"
+    }
+  ],
+  "phases": {
+    "pilot": { "partition": "calibration", "cases": 12, "repetitions": 1, "plannedRequests": 48 },
+    "held-out": { "partition": "evaluation", "cases": 144, "repetitions": 3, "plannedRequests": 1728 }
+  },
+  "executionOrder": "sequential-models",
+  "concurrencyPerModel": 2,
+  "globalConcurrency": 2,
+  "liveApproved": false
+}

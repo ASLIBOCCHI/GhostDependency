@@ -1,0 +1,103 @@
+condition,metric,value,numerator,denominator,population,unit
+B0,precision,0.5,10,20,"positive predictions on all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B0,recall,1,10,10,"truth positives among all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B0,f1,0.6666666666666666,20,30,"positive predictions plus truth positives among all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B0,end_to_end_correct,0.5454545454545454,12,22,"all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B0,valid_precision,0.5,10,20,"positive predictions on resolved-truth slots with a valid response, including valid abstentions",fraction
+B0,valid_recall,1,10,10,"truth positives among resolved-truth slots with a valid response, including valid abstentions",fraction
+B0,valid_f1,0.6666666666666666,20,30,"positive predictions plus truth positives among resolved-truth slots with a valid response, including valid abstentions",fraction
+B0,valid_end_to_end_correct,0.5454545454545454,12,22,"resolved-truth slots with a valid response, including valid abstentions",fraction
+B0,valid_resolved_truth_coverage,1,22,22,resolved-truth slots with a valid response,fraction
+B0,response_validity,1,24,24,all planned slots,fraction
+B0,assessment_coverage,1,24,24,all planned slots,fraction
+B0,resolved_truth_coverage,1,22,22,resolved-truth slots,fraction
+B0,selective_accuracy,0.5454545454545454,12,22,resolved-truth slots with a conclusive prediction,fraction
+B0,unresolved_rate,0,0,24,all planned slots,fraction
+B0,invalid_rate,0,0,24,all planned slots,fraction
+B0,failed_rate,0,0,24,all planned slots,fraction
+B0,unattempted_rate,0,0,24,all planned slots,fraction
+B0,analysis_time_p50,0.017299999999977445,,24,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B0,analysis_time_p95,0.03753000000004078,,24,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B1,precision,1,7,7,"positive predictions on all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B1,recall,0.7,7,10,"truth positives among all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B1,f1,0.8235294117647058,14,17,"positive predictions plus truth positives among all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B1,end_to_end_correct,0.6818181818181818,15,22,"all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B1,valid_precision,1,7,7,"positive predictions on resolved-truth slots with a valid response, including valid abstentions",fraction
+B1,valid_recall,0.7,7,10,"truth positives among resolved-truth slots with a valid response, including valid abstentions",fraction
+B1,valid_f1,0.8235294117647058,14,17,"positive predictions plus truth positives among resolved-truth slots with a valid response, including valid abstentions",fraction
+B1,valid_end_to_end_correct,0.6818181818181818,15,22,"resolved-truth slots with a valid response, including valid abstentions",fraction
+B1,valid_resolved_truth_coverage,0.6818181818181818,15,22,resolved-truth slots with a valid response,fraction
+B1,response_validity,1,24,24,all planned slots,fraction
+B1,assessment_coverage,0.625,15,24,all planned slots,fraction
+B1,resolved_truth_coverage,0.6818181818181818,15,22,resolved-truth slots,fraction
+B1,selective_accuracy,1,15,15,resolved-truth slots with a conclusive prediction,fraction
+B1,unresolved_rate,0.375,9,24,all planned slots,fraction
+B1,invalid_rate,0,0,24,all planned slots,fraction
+B1,failed_rate,0,0,24,all planned slots,fraction
+B1,unattempted_rate,0,0,24,all planned slots,fraction
+B1,analysis_time_p50,0.026649999999989404,,24,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B1,analysis_time_p95,0.15019499999998778,,24,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B2,precision,1,27,27,"positive predictions on all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B2,recall,0.9,27,30,"truth positives among all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B2,f1,0.9473684210526315,54,57,"positive predictions plus truth positives among all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B2,end_to_end_correct,0.8484848484848485,56,66,"all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B2,valid_precision,1,27,27,"positive predictions on resolved-truth slots with a valid response, including valid abstentions",fraction
+B2,valid_recall,0.9,27,30,"truth positives among resolved-truth slots with a valid response, including valid abstentions",fraction
+B2,valid_f1,0.9473684210526315,54,57,"positive predictions plus truth positives among resolved-truth slots with a valid response, including valid abstentions",fraction
+B2,valid_end_to_end_correct,0.8615384615384616,56,65,"resolved-truth slots with a valid response, including valid abstentions",fraction
+B2,valid_resolved_truth_coverage,0.8615384615384616,56,65,resolved-truth slots with a valid response,fraction
+B2,response_validity,0.9722222222222222,70,72,all planned slots,fraction
+B2,assessment_coverage,0.8472222222222222,61,72,all planned slots,fraction
+B2,resolved_truth_coverage,0.8484848484848485,56,66,resolved-truth slots,fraction
+B2,selective_accuracy,1,56,56,resolved-truth slots with a conclusive prediction,fraction
+B2,unresolved_rate,0.125,9,72,all planned slots,fraction
+B2,invalid_rate,0.027777777777777776,2,72,all planned slots,fraction
+B2,failed_rate,0,0,72,all planned slots,fraction
+B2,unattempted_rate,0,0,72,all planned slots,fraction
+B2,analysis_time_p50,6792.5,,72,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B2,analysis_time_p95,19923.950000000004,,72,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B2,observed_inputTokens,68130,,72,issued attempts with a usage value for this field,tokens
+B2,observed_inputTokens_coverage,1,72,72,issued attempts including attempts with unknown receipts,fraction
+B2,observed_outputTokens,89949,,72,issued attempts with a usage value for this field,tokens
+B2,observed_outputTokens_coverage,1,72,72,issued attempts including attempts with unknown receipts,fraction
+B2,observed_totalTokens,158079,,72,issued attempts with a usage value for this field,tokens
+B2,observed_totalTokens_coverage,1,72,72,issued attempts including attempts with unknown receipts,fraction
+B2,repeat_agreement,0.9444444444444444,68,72,within-case unordered repetition pairs with two attempted outcomes,fraction
+B2,conclusive_repeat_agreement,1,59,59,within-case unordered repetition pairs with two conclusive predictions,fraction
+B2,valid_attempt_rate,0.9722222222222222,70,72,all issued provider attempts,fraction
+B2,first_attempt_validity,0.9722222222222222,70,72,all planned slots,fraction
+B2,valid_after_retry,,0,0,issued retries,fraction
+B2,transport_failure_attempt_rate,0,0,72,all issued provider attempts,fraction
+B2,truncation_attempt_rate,0.027777777777777776,2,72,all issued provider attempts,fraction
+B3,precision,1,27,27,"positive predictions on all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B3,recall,0.9,27,30,"truth positives among all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B3,f1,0.9473684210526315,54,57,"positive predictions plus truth positives among all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B3,end_to_end_correct,0.8333333333333334,55,66,"all resolved-truth slots, including abstentions and incomplete predictions",fraction
+B3,valid_precision,1,27,27,"positive predictions on resolved-truth slots with a valid response, including valid abstentions",fraction
+B3,valid_recall,0.9,27,30,"truth positives among resolved-truth slots with a valid response, including valid abstentions",fraction
+B3,valid_f1,0.9473684210526315,54,57,"positive predictions plus truth positives among resolved-truth slots with a valid response, including valid abstentions",fraction
+B3,valid_end_to_end_correct,0.859375,55,64,"resolved-truth slots with a valid response, including valid abstentions",fraction
+B3,valid_resolved_truth_coverage,0.859375,55,64,resolved-truth slots with a valid response,fraction
+B3,response_validity,0.9583333333333334,69,72,all planned slots,fraction
+B3,assessment_coverage,0.8333333333333334,60,72,all planned slots,fraction
+B3,resolved_truth_coverage,0.8333333333333334,55,66,resolved-truth slots,fraction
+B3,selective_accuracy,1,55,55,resolved-truth slots with a conclusive prediction,fraction
+B3,unresolved_rate,0.125,9,72,all planned slots,fraction
+B3,invalid_rate,0.041666666666666664,3,72,all planned slots,fraction
+B3,failed_rate,0,0,72,all planned slots,fraction
+B3,unattempted_rate,0,0,72,all planned slots,fraction
+B3,analysis_time_p50,6707.5,,72,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B3,analysis_time_p95,25309.200000000004,,72,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B3,observed_inputTokens,67464,,72,issued attempts with a usage value for this field,tokens
+B3,observed_inputTokens_coverage,1,72,72,issued attempts including attempts with unknown receipts,fraction
+B3,observed_outputTokens,91288,,72,issued attempts with a usage value for this field,tokens
+B3,observed_outputTokens_coverage,1,72,72,issued attempts including attempts with unknown receipts,fraction
+B3,observed_totalTokens,158752,,72,issued attempts with a usage value for this field,tokens
+B3,observed_totalTokens_coverage,1,72,72,issued attempts including attempts with unknown receipts,fraction
+B3,repeat_agreement,0.9166666666666666,66,72,within-case unordered repetition pairs with two attempted outcomes,fraction
+B3,conclusive_repeat_agreement,1,57,57,within-case unordered repetition pairs with two conclusive predictions,fraction
+B3,valid_attempt_rate,0.9583333333333334,69,72,all issued provider attempts,fraction
+B3,first_attempt_validity,0.9583333333333334,69,72,all planned slots,fraction
+B3,valid_after_retry,,0,0,issued retries,fraction
+B3,transport_failure_attempt_rate,0,0,72,all issued provider attempts,fraction
+B3,truncation_attempt_rate,0.027777777777777776,2,72,all issued provider attempts,fraction

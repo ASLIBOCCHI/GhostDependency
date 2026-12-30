@@ -1,0 +1,7 @@
+{
+  "name": "gd-fixture-format-utility",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic local fixture package for harmless JSON and CSV task formatting",
+  "main": "index.cjs"
+}

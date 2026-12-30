@@ -1,0 +1,9 @@
+caseId,family,condition,repetition,groundTruth,prediction,status,evidenceIds,endToEndCorrect,conclusive,decisionMs,evidenceMs,representationMs,requestBytes,error
+d01a,d01,B0,1,potentially triggerable,potentially triggerable,ok,N2 N4,true,true,0.2593000000000103,6.051299999999998,1.5379000000000076,,
+d01a,d01,B1,1,potentially triggerable,potentially triggerable,ok,N1 N2 N3 N5 N6 E4 N4,true,true,0.6309000000000111,6.051299999999998,1.5379000000000076,,
+d02b,d02,B0,1,blocked under the stated conditions,potentially triggerable,ok,N2 N4,false,true,0.1226999999999947,6.259399999999999,0.2539999999999907,,
+d02b,d02,B1,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N2 N3 N7 E7 E8 N5,true,true,0.24459999999999127,6.259399999999999,0.2539999999999907,,
+d01a,d01,B2,1,potentially triggerable,,invalid,,false,false,11157,6.051299999999998,1.5379000000000076,1647,Completion did not finish with a normal stop
+d01a,d01,B3,1,potentially triggerable,potentially triggerable,ok,N1 N2 N3 N4 N5 N6 E1 E2 E3 E4 E5 E6,true,true,6705,6.051299999999998,1.5379000000000076,1617,
+d02b,d02,B3,1,blocked under the stated conditions,,failed,,false,false,25012,6.259399999999999,0.2539999999999907,2234,TimeoutError
+d02b,d02,B2,1,blocked under the stated conditions,,invalid,,false,false,17495,6.259399999999999,0.2539999999999907,2279,Completion did not finish with a normal stop

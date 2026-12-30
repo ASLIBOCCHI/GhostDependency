@@ -1,0 +1,6 @@
+reference,treatment,population,pairs,resolvedPairs,resolvedFamilies,treatmentOnlyCorrect,referenceOnlyCorrect,correctRateDifference,coverageDifference,lower95,upper95
+B0,B1,all matched slots,24,22,12,6,3,0.13636363636363635,-0.375,,
+B1,B2,all matched slots,72,66,12,15,4,0.16666666666666666,0.2222222222222222,,
+B1,B3,all matched slots,72,66,12,15,5,0.15151515151515152,0.20833333333333334,,
+B2,B3,all matched slots,72,66,12,1,2,-0.015151515151515152,-0.013888888888888888,-0.047619047619047616,0
+B2,B3,two valid responses,67,63,12,0,0,0,0,,

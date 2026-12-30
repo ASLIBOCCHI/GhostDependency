@@ -1,0 +1,31 @@
+{
+  "schema": "ghostdependency-evaluation-03-gpt-only-authorization/1",
+  "experimentId": "evaluation-03",
+  "phase": "held-out",
+  "version": "held-out-gpt-v1",
+  "approved": true,
+  "approvedBy": "Gavin Justine",
+  "recordedAtUtc": "2026-12-25T01:12:06.143Z",
+  "authorizationSource": "Explicit researcher authorization in Final Evaluation-03 GPT-Only Execution",
+  "benchmarkFreezeSha256": "553d1cfe9ec7467968b9a229cde3710357cdde329b3a7ab33552d8eb92cca19b",
+  "preparationSha256": "3a15f492473e2986821fb8bf624ebd1dd10011379ad913b52a213a944cb1ce2d",
+  "planSha256": "a45817dc7acc8c149c0ee0b988f718e8982c69fef7eed4e26386283c48927fb7",
+  "pilotSummarySha256": "baf7cd271b27a271e9a286de78a748a5436a195073154e0544830b0a8a08aba8",
+  "modelIds": [
+    "gpt-6-2-sol"
+  ],
+  "routes": [
+    "zr/gpt-6.2-sol"
+  ],
+  "approvedPlannedRequests": 864,
+  "retryPolicy": {
+    "maxAttempts": 2,
+    "maxRetryDelayMs": 8000,
+    "statuses": [
+      429,
+      502,
+      503,
+      504
+    ]
+  }
+}

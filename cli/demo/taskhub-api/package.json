@@ -1,0 +1,17 @@
+{
+  "name": "taskhub-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic TaskHub API fixture for GhostDependency evidence-aware assessment demonstrations",
+  "main": "src/app.cjs",
+  "scripts": {
+    "start": "node src/server.cjs",
+    "test": "node --test tests/taskhub.test.cjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "gd-fixture-auth-helper": "file:packages/gd-fixture-auth-helper",
+    "gd-fixture-export-service": "file:packages/gd-fixture-export-service",
+    "gd-fixture-task-processing": "file:packages/gd-fixture-task-processing"
+  }
+}

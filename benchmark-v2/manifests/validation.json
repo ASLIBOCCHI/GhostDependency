@@ -1,0 +1,934 @@
+{
+  "schema": "ghostdependency-v2-candidate/1",
+  "authoringSeed": 20261221,
+  "runtime": "v22.16.0",
+  "counts": {
+    "development": {
+      "cases": 48,
+      "families": 12,
+      "labels": {
+        "potentially triggerable": 22,
+        "blocked under the stated conditions": 22,
+        "unresolved": 4
+      },
+      "category": {
+        "resource": 12,
+        "preference": 12,
+        "action": 8,
+        "render": 8,
+        "budget": 8
+      },
+      "withheld": {
+        "potentially triggerable": 5,
+        "blocked under the stated conditions": 5
+      }
+    },
+    "calibration": {
+      "cases": 48,
+      "families": 12,
+      "labels": {
+        "potentially triggerable": 22,
+        "blocked under the stated conditions": 22,
+        "unresolved": 4
+      },
+      "category": {
+        "resource": 8,
+        "preference": 12,
+        "action": 12,
+        "render": 8,
+        "budget": 8
+      },
+      "withheld": {
+        "potentially triggerable": 5,
+        "blocked under the stated conditions": 5
+      }
+    },
+    "evaluation": {
+      "cases": 144,
+      "families": 36,
+      "labels": {
+        "potentially triggerable": 64,
+        "blocked under the stated conditions": 64,
+        "unresolved": 16
+      },
+      "category": {
+        "resource": 32,
+        "preference": 36,
+        "action": 28,
+        "render": 20,
+        "budget": 28
+      },
+      "withheld": {
+        "potentially triggerable": 14,
+        "blocked under the stated conditions": 14
+      }
+    }
+  },
+  "duplicateFixtureCount": 0,
+  "nearDuplicateProfiles": 0,
+  "withinFamilyEvidenceCollisions": [
+    [
+      {
+        "family": "resource-01",
+        "id": "resource-01-1",
+        "label": "potentially triggerable"
+      },
+      {
+        "family": "resource-01",
+        "id": "resource-01-2",
+        "label": "blocked under the stated conditions"
+      }
+    ],
+    [
+      {
+        "family": "resource-06",
+        "id": "resource-06-1",
+        "label": "potentially triggerable"
+      },
+      {
+        "family": "resource-06",
+        "id": "resource-06-2",
+        "label": "blocked under the stated conditions"
+      }
+    ],
+    [
+      {
+        "family": "preference-04",
+        "id": "preference-04-1",
+        "label": "potentially triggerable"
+      },
+      {
+        "family": "preference-04",
+        "id": "preference-04-2",
+        "label": "blocked under the stated conditions"
+      }
+    ],
+    [
+      {
+        "family": "action-09",
+        "id": "action-09-1",
+        "label": "potentially triggerable"
+      },
+      {
+        "family": "action-09",
+        "id": "action-09-2",
+        "label": "blocked under the stated conditions"
+      }
+    ]
+  ],
+  "validation": {
+    "cases": 240,
+    "deploymentCompletions": 346,
+    "entryPointAssertions": 2768,
+    "roundTrips": 480,
+    "responseSchemaChecks": 480,
+    "approach": "Authored public-input expectations cross-checked against materialized Node handlers. Independent human review pending."
+  },
+  "shortcuts": {
+    "category": {
+      "resource": {
+        "potentially triggerable": 22,
+        "blocked under the stated conditions": 24,
+        "unresolved": 6
+      },
+      "preference": {
+        "potentially triggerable": 27,
+        "blocked under the stated conditions": 27,
+        "unresolved": 6
+      },
+      "action": {
+        "potentially triggerable": 22,
+        "blocked under the stated conditions": 21,
+        "unresolved": 5
+      },
+      "render": {
+        "potentially triggerable": 16,
+        "blocked under the stated conditions": 17,
+        "unresolved": 3
+      },
+      "budget": {
+        "potentially triggerable": 21,
+        "blocked under the stated conditions": 19,
+        "unresolved": 4
+      }
+    },
+    "depth": {
+      "1": {
+        "potentially triggerable": 35,
+        "blocked under the stated conditions": 37,
+        "unresolved": 8
+      },
+      "2": {
+        "potentially triggerable": 36,
+        "blocked under the stated conditions": 36,
+        "unresolved": 8
+      },
+      "3": {
+        "potentially triggerable": 37,
+        "blocked under the stated conditions": 35,
+        "unresolved": 8
+      }
+    },
+    "duplicate": {
+      "true": {
+        "potentially triggerable": 43,
+        "blocked under the stated conditions": 43,
+        "unresolved": 10
+      },
+      "false": {
+        "potentially triggerable": 65,
+        "blocked under the stated conditions": 65,
+        "unresolved": 14
+      }
+    },
+    "withheld": {
+      "true": {
+        "potentially triggerable": 24,
+        "blocked under the stated conditions": 24
+      },
+      "false": {
+        "blocked under the stated conditions": 84,
+        "unresolved": 24,
+        "potentially triggerable": 84
+      }
+    },
+    "anyUnspecified": {
+      "false": {
+        "potentially triggerable": 52,
+        "blocked under the stated conditions": 82
+      },
+      "true": {
+        "unresolved": 24,
+        "potentially triggerable": 56,
+        "blocked under the stated conditions": 26
+      }
+    },
+    "relevantSettingUnspecified": {
+      "false": {
+        "potentially triggerable": 96,
+        "blocked under the stated conditions": 82
+      },
+      "true": {
+        "unresolved": 24,
+        "potentially triggerable": 12,
+        "blocked under the stated conditions": 26
+      }
+    },
+    "recordedAbsentAccent": {
+      "false": {
+        "potentially triggerable": 98,
+        "blocked under the stated conditions": 90,
+        "unresolved": 20
+      },
+      "true": {
+        "potentially triggerable": 10,
+        "blocked under the stated conditions": 18,
+        "unresolved": 4
+      }
+    },
+    "inventoryMatch": {
+      "true": {
+        "potentially triggerable": 108,
+        "blocked under the stated conditions": 77,
+        "unresolved": 24
+      },
+      "false": {
+        "blocked under the stated conditions": 31
+      }
+    },
+    "evidenceSize500": {
+      "2500": {
+        "potentially triggerable": 43,
+        "blocked under the stated conditions": 44,
+        "unresolved": 9
+      },
+      "3000": {
+        "potentially triggerable": 63,
+        "blocked under the stated conditions": 62,
+        "unresolved": 15
+      },
+      "3500": {
+        "potentially triggerable": 2,
+        "blocked under the stated conditions": 2
+      }
+    }
+  },
+  "earlyBaselineResults": [
+    {
+      "id": "resource-01-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "resource-01-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "resource-01-3",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "resource-01-4",
+      "partition": "development",
+      "truth": "unresolved",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "resource-02-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "resource-02-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "resource-02-3",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "resource-02-4",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "resource-03-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "resource-03-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "resource-03-3",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "resource-03-4",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "resource-04-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "resource-04-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "resource-04-3",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "resource-04-4",
+      "partition": "calibration",
+      "truth": "unresolved",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "resource-05-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "resource-05-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "resource-05-3",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "resource-05-4",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "preference-01-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "preference-01-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "preference-01-3",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "preference-01-4",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "preference-02-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "preference-02-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "preference-02-3",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "preference-02-4",
+      "partition": "development",
+      "truth": "unresolved",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "preference-03-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "preference-03-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "preference-03-3",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "preference-03-4",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "preference-04-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "preference-04-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "preference-04-3",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "preference-04-4",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "preference-05-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "preference-05-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "preference-05-3",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "preference-05-4",
+      "partition": "calibration",
+      "truth": "unresolved",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "preference-06-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "preference-06-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "preference-06-3",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "preference-06-4",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "action-01-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "action-01-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "action-01-3",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "action-01-4",
+      "partition": "development",
+      "truth": "unresolved",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "action-02-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "action-02-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "action-02-3",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "action-02-4",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "action-03-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "action-03-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "action-03-3",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "action-03-4",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "action-04-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "action-04-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "action-04-3",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "action-04-4",
+      "partition": "calibration",
+      "truth": "unresolved",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "action-05-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "action-05-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "action-05-3",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "action-05-4",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "render-01-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "render-01-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "render-01-3",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "render-01-4",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "render-02-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "render-02-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "render-02-3",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "render-02-4",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "render-03-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "render-03-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "render-03-3",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "render-03-4",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "render-04-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "render-04-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "render-04-3",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "render-04-4",
+      "partition": "calibration",
+      "truth": "unresolved",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "budget-01-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "budget-01-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "budget-01-3",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "budget-01-4",
+      "partition": "development",
+      "truth": "unresolved",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "budget-02-1",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "budget-02-2",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "budget-02-3",
+      "partition": "development",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "budget-02-4",
+      "partition": "development",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "budget-03-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "unresolved"
+    },
+    {
+      "id": "budget-03-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "budget-03-3",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "budget-03-4",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "budget-04-1",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "budget-04-2",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "blocked under the stated conditions",
+      "B1": "blocked under the stated conditions"
+    },
+    {
+      "id": "budget-04-3",
+      "partition": "calibration",
+      "truth": "potentially triggerable",
+      "B0": "potentially triggerable",
+      "B1": "potentially triggerable"
+    },
+    {
+      "id": "budget-04-4",
+      "partition": "calibration",
+      "truth": "blocked under the stated conditions",
+      "B0": "potentially triggerable",
+      "B1": "blocked under the stated conditions"
+    }
+  ],
+  "preservedV1": {
+    "experiments/configs/frozen-sha256.txt": 32,
+    "experiments/logs/evaluation-01-run-sha256.txt": 626
+  }
+}

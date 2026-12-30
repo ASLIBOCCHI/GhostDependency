@@ -1,0 +1,33 @@
+caseId,family,condition,repetition,groundTruth,prediction,status,evidenceIds,endToEndCorrect,conclusive,decisionMs,evidenceMs,representationMs,requestBytes,error
+d01a,d01,B0,1,potentially triggerable,potentially triggerable,ok,N2 N4,true,true,0.271000000000015,4.613199999999999,1.5878999999999976,,
+d01a,d01,B1,1,potentially triggerable,potentially triggerable,ok,N1 N2 N3 N5 N6 E4 N4,true,true,0.6000999999999976,4.613199999999999,1.5878999999999976,,
+d01b,d01,B0,1,blocked under the stated conditions,potentially triggerable,ok,N2 N4,false,true,0.030799999999999272,4.043599999999998,0.19599999999999795,,
+d01b,d01,B1,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N2 N3 N5,true,true,0.20690000000001874,4.043599999999998,0.19599999999999795,,
+d02a,d02,B0,1,potentially triggerable,potentially triggerable,ok,N2 N5,true,true,0.04810000000000514,4.8964,0.22639999999999816,,
+d02a,d02,B1,1,potentially triggerable,potentially triggerable,ok,N1 N2 N3 N7 E7 E8 N5,true,true,0.14740000000000464,4.8964,0.22639999999999816,,
+d02b,d02,B0,1,blocked under the stated conditions,potentially triggerable,ok,N2 N4,false,true,0.022499999999979536,4.625200000000007,0.19190000000000396,,
+d02b,d02,B1,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N2 N3 N7 E7 E8 N5,true,true,0.045199999999994134,4.625200000000007,0.19190000000000396,,
+d03a,d03,B0,1,potentially triggerable,potentially triggerable,ok,N2 N4,true,true,0.017399999999980764,4.807299999999998,0.1968000000000103,,
+d03a,d03,B1,1,potentially triggerable,unresolved,ok,N1 N2 N3 N6,false,false,0.026399999999995316,4.807299999999998,0.1968000000000103,,
+d03b,d03,B0,1,blocked under the stated conditions,potentially triggerable,ok,N2 N4,false,true,0.019300000000015416,4.960700000000003,0.1891999999999996,,
+d03b,d03,B1,1,blocked under the stated conditions,unresolved,ok,N1 N2 N3 N6,false,false,0.1098999999999819,4.960700000000003,0.1891999999999996,,
+d04a,d04,B0,1,unresolved,potentially triggerable,ok,N2 N4,,true,0.026600000000001955,5.723299999999995,0.21299999999999386,,
+d04a,d04,B1,1,unresolved,unresolved,ok,N1 N2 N3 N7,,false,0.041100000000000136,5.723299999999995,0.21299999999999386,,
+d04b,d04,B0,1,blocked under the stated conditions,potentially triggerable,ok,N2 N4,false,true,0.03839999999999577,1.359199999999987,0.19230000000001723,,
+d04b,d04,B1,1,blocked under the stated conditions,unresolved,ok,N1 N2 N3,false,false,0.012099999999975353,1.359199999999987,0.19230000000001723,,
+d01a,d01,B2,1,potentially triggerable,potentially triggerable,ok,N1 N2 N3 N4 N5 N6 E4 E5 E6,true,true,7162,4.613199999999999,1.5878999999999976,1647,
+d01a,d01,B3,1,potentially triggerable,potentially triggerable,ok,N1 N2 N3 N4 N5 N6 E1 E4 E5 E6,true,true,11741,4.613199999999999,1.5878999999999976,1617,
+d01b,d01,B3,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N3 N5 E1 E5,true,true,5101,4.043599999999998,0.19599999999999795,1618,
+d01b,d01,B2,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N2 N3 N4 N5 N6 E4 E5 E6,true,true,4286,4.043599999999998,0.19599999999999795,1648,
+d02a,d02,B2,1,potentially triggerable,potentially triggerable,ok,N1 N2 N5 N6 N7 E7 E8,true,true,5234,4.8964,0.22639999999999816,2279,
+d02a,d02,B3,1,potentially triggerable,potentially triggerable,ok,N1 N2 N5 N6 N7 E7 E8,true,true,5384,4.8964,0.22639999999999816,2234,
+d02b,d02,B3,1,blocked under the stated conditions,,invalid,,false,false,30566,4.625200000000007,0.19190000000000396,2234,Completion did not finish with a normal stop
+d02b,d02,B2,1,blocked under the stated conditions,,invalid,,false,false,34157,4.625200000000007,0.19190000000000396,2279,Completion did not finish with a normal stop
+d03a,d03,B2,1,potentially triggerable,potentially triggerable,ok,N1 N2 N3 N4 N6 N7 E1 E5 E6,true,true,4950,4.807299999999998,0.1968000000000103,2062,
+d03a,d03,B3,1,potentially triggerable,potentially triggerable,ok,N1 N2 N3 N4 N5 N6 N7 E1 E5 E6 E8,true,true,8713,4.807299999999998,0.1968000000000103,2022,
+d03b,d03,B3,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N2 N3 N4 N6 N7 E3 E5 E6,true,true,5811,4.960700000000003,0.1891999999999996,2021,
+d03b,d03,B2,1,blocked under the stated conditions,,invalid,,false,false,17727,4.960700000000003,0.1891999999999996,2061,Completion did not finish with a normal stop
+d04a,d04,B2,1,unresolved,blocked under the stated conditions,ok,N1 N3 N7 N8 E1 E9 E10,,true,5801,5.723299999999995,0.21299999999999386,2439,
+d04a,d04,B3,1,unresolved,blocked under the stated conditions,ok,N3 N7 N8 N1 N2,,true,4463,5.723299999999995,0.21299999999999386,2389,
+d04b,d04,B3,1,blocked under the stated conditions,,invalid,,false,false,12477,1.359199999999987,0.19230000000001723,1815,Completion did not finish with a normal stop
+d04b,d04,B2,1,blocked under the stated conditions,,failed,,false,false,35014,1.359199999999987,0.19230000000001723,1845,TimeoutError

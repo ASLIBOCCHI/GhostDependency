@@ -1,0 +1,7 @@
+{
+  "endpoint": "https://api.zephrouter.com/v1/chat/completions",
+  "model": "zr/deepseek-v4.1-flash",
+  "max_tokens": 128,
+  "temperature": 0,
+  "timeoutMs": 30000
+}

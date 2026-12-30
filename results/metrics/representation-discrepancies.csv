@@ -1,0 +1,6 @@
+caseId,family,repetition,groundTruth,text,graph,textCorrect,graphCorrect,sameEvidence,textError,graphError
+e06b,e06,1,blocked under the stated conditions,blocked under the stated conditions,invalid,true,false,true,,"Invalid assessment, evidence IDs, rationale or uncertainty"
+e11a,e11,1,unresolved,blocked under the stated conditions,invalid,,,true,,Completion did not finish with a normal stop
+e06b,e06,2,blocked under the stated conditions,invalid,blocked under the stated conditions,false,true,true,Completion did not finish with a normal stop,
+e11a,e11,2,unresolved,invalid,blocked under the stated conditions,,,true,Completion did not finish with a normal stop,
+e03b,e03,3,blocked under the stated conditions,blocked under the stated conditions,invalid,true,false,true,,Completion did not finish with a normal stop

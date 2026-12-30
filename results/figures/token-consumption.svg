@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 387" width="920" height="387" role="img" aria-labelledby="title desc">
+<title id="title">Provider-reported token consumption</title><desc id="desc">Held-out synthetic evaluation · 24 cases · 12 families. Totals include all issued attempts reporting the relevant usage field. See token-usage.csv for counts.</desc>
+<rect width="920" height="387" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172535">
+<text x="30" y="45" font-size="29" font-weight="700">Provider-reported token consumption</text>
+<text x="30" y="75" font-size="16">Held-out synthetic evaluation · 24 cases · 12 families</text>
+<line x1="244" y1="104" x2="244" y2="282" stroke="#CFD7DE"/><text x="244" y="302" text-anchor="middle" font-size="13">0</text>
+<line x1="350" y1="104" x2="350" y2="282" stroke="#CFD7DE"/><text x="350" y="302" text-anchor="middle" font-size="13">20,000</text>
+<line x1="456" y1="104" x2="456" y2="282" stroke="#CFD7DE"/><text x="456" y="302" text-anchor="middle" font-size="13">40,000</text>
+<line x1="562" y1="104" x2="562" y2="282" stroke="#CFD7DE"/><text x="562" y="302" text-anchor="middle" font-size="13">60,000</text>
+<line x1="668" y1="104" x2="668" y2="282" stroke="#CFD7DE"/><text x="668" y="302" text-anchor="middle" font-size="13">80,000</text>
+<line x1="774" y1="104" x2="774" y2="282" stroke="#CFD7DE"/><text x="774" y="302" text-anchor="middle" font-size="13">100,000</text>
+<text x="30" y="140" font-size="17" font-weight="650">B2 · Text LLM</text>
+<rect x="244" y="124" width="361.089" height="19" rx="2" fill="#23776F"/><text x="612.0889999999999" y="138" font-size="14">68,130</text>
+<rect x="244" y="151" width="476.7297" height="19" rx="2" fill="#674B90"/><text x="727.7297" y="165" font-size="14">89,949</text>
+<text x="30" y="225" font-size="17" font-weight="650">B3 · Graph LLM</text>
+<rect x="244" y="209" width="357.55920000000003" height="19" rx="2" fill="#23776F"/><text x="608.5592" y="223" font-size="14">67,464</text>
+<rect x="244" y="236" width="483.82640000000004" height="19" rx="2" fill="#674B90"/><text x="734.8264" y="250" font-size="14">91,288</text>
+<rect x="30" y="326" width="16" height="16" rx="2" fill="#23776F"/><text x="53" y="338" font-size="15">Input tokens</text>
+<rect x="405" y="326" width="16" height="16" rx="2" fill="#674B90"/><text x="428" y="338" font-size="15">Output tokens</text>
+<text x="30" y="368" font-size="13">Totals include all issued attempts reporting the relevant usage field. See token-usage.csv for counts.</text>
+</g>
+</svg>

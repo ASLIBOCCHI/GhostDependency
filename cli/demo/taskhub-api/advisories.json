@@ -1,0 +1,65 @@
+{
+  "auditReportVersion": 2,
+  "synthetic": true,
+  "notice": "SYNTHETIC ADVISORIES ONLY. These entries are local fixture metadata for GhostDependency demonstrations. They are not real npm advisories, do not describe real vulnerabilities, and use no CVE identifiers.",
+  "routing": { "package": "express", "routerFactory": "Router", "mount": "use", "routeMethods": ["get", "post", "patch", "delete"] },
+  "vulnerabilities": {
+    "gd-fixture-task-processing": {
+      "synthetic": true,
+      "via": [
+        {
+          "source": "SYNTH-TASKHUB-1",
+          "name": "gd-fixture-task-processing",
+          "range": "1.0.0",
+          "severity": "moderate",
+          "synthetic": true,
+          "criterion": {
+            "operation": "emitInertMarker",
+            "argumentIndex": 0,
+            "equals": true,
+            "terminal": { "package": "gd-fixture-parser-utility", "range": "1.0.0", "operation": "emitInertMarker" }
+          }
+        }
+      ],
+      "nodes": ["node_modules/gd-fixture-task-processing"]
+    },
+    "gd-fixture-auth-helper": {
+      "synthetic": true,
+      "via": [
+        {
+          "source": "SYNTH-TASKHUB-2",
+          "name": "gd-fixture-auth-helper",
+          "range": "1.0.0",
+          "severity": "moderate",
+          "synthetic": true,
+          "criterion": {
+            "operation": "emitInertMarker",
+            "argumentIndex": 0,
+            "equals": true,
+            "terminal": { "package": "gd-fixture-token-utility", "range": "1.0.0", "operation": "emitInertMarker" }
+          }
+        }
+      ],
+      "nodes": ["node_modules/gd-fixture-auth-helper"]
+    },
+    "gd-fixture-export-service": {
+      "synthetic": true,
+      "via": [
+        {
+          "source": "SYNTH-TASKHUB-3",
+          "name": "gd-fixture-export-service",
+          "range": "1.0.0",
+          "severity": "moderate",
+          "synthetic": true,
+          "criterion": {
+            "operation": "emitInertMarker",
+            "argumentIndex": 0,
+            "equals": true,
+            "terminal": { "package": "gd-fixture-format-utility", "range": "1.0.0", "operation": "emitInertMarker" }
+          }
+        }
+      ],
+      "nodes": ["node_modules/gd-fixture-export-service"]
+    }
+  }
+}

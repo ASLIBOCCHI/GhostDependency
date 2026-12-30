@@ -1,0 +1,69 @@
+condition,metric,value,numerator,denominator,population,unit
+B0,precision,0.5,1,2,positive predictions on resolved truth,fraction
+B0,recall,1,1,1,"truth-positive slots, including incomplete and abstaining predictions",fraction
+B0,f1,0.6666666666666666,2,3,positive predictions on resolved truth plus truth positives,fraction
+B0,assessment_coverage,1,2,2,all planned slots,fraction
+B0,resolved_truth_coverage,1,2,2,resolved-truth slots,fraction
+B0,selective_accuracy,0.5,1,2,resolved-truth slots with a conclusive prediction,fraction
+B0,end_to_end_correct,0.5,1,2,all resolved-truth slots,fraction
+B0,unresolved_rate,0,0,2,all planned slots,fraction
+B0,invalid_rate,0,0,2,all planned slots,fraction
+B0,failed_rate,0,0,2,all planned slots,fraction
+B0,unattempted_rate,0,0,2,all planned slots,fraction
+B0,analysis_time_p50,0.1910000000000025,,2,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B0,analysis_time_p95,0.2524700000000095,,2,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B1,precision,1,1,1,positive predictions on resolved truth,fraction
+B1,recall,1,1,1,"truth-positive slots, including incomplete and abstaining predictions",fraction
+B1,f1,1,2,2,positive predictions on resolved truth plus truth positives,fraction
+B1,assessment_coverage,1,2,2,all planned slots,fraction
+B1,resolved_truth_coverage,1,2,2,resolved-truth slots,fraction
+B1,selective_accuracy,1,2,2,resolved-truth slots with a conclusive prediction,fraction
+B1,end_to_end_correct,1,2,2,all resolved-truth slots,fraction
+B1,unresolved_rate,0,0,2,all planned slots,fraction
+B1,invalid_rate,0,0,2,all planned slots,fraction
+B1,failed_rate,0,0,2,all planned slots,fraction
+B1,unattempted_rate,0,0,2,all planned slots,fraction
+B1,analysis_time_p50,0.4377500000000012,,2,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B1,analysis_time_p95,0.61158500000001,,2,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B2,precision,,0,0,positive predictions on resolved truth,fraction
+B2,recall,0,0,1,"truth-positive slots, including incomplete and abstaining predictions",fraction
+B2,f1,0,0,1,positive predictions on resolved truth plus truth positives,fraction
+B2,assessment_coverage,0,0,2,all planned slots,fraction
+B2,resolved_truth_coverage,0,0,2,resolved-truth slots,fraction
+B2,selective_accuracy,,0,0,resolved-truth slots with a conclusive prediction,fraction
+B2,end_to_end_correct,0,0,2,all resolved-truth slots,fraction
+B2,unresolved_rate,0,0,2,all planned slots,fraction
+B2,invalid_rate,1,2,2,all planned slots,fraction
+B2,failed_rate,0,0,2,all planned slots,fraction
+B2,unattempted_rate,0,0,2,all planned slots,fraction
+B2,analysis_time_p50,14326,,2,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B2,analysis_time_p95,17178.1,,2,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B2,observed_inputTokens,1694,,2,issued attempts with a usage value for this field,tokens
+B2,observed_inputTokens_coverage,1,2,2,issued attempts including attempts with unknown receipts,fraction
+B2,observed_outputTokens,1536,,2,issued attempts with a usage value for this field,tokens
+B2,observed_outputTokens_coverage,1,2,2,issued attempts including attempts with unknown receipts,fraction
+B2,observed_totalTokens,3230,,2,issued attempts with a usage value for this field,tokens
+B2,observed_totalTokens_coverage,1,2,2,issued attempts including attempts with unknown receipts,fraction
+B2,repeat_agreement,,0,0,"within-case unordered repetition pairs, pooled descriptively",fraction
+B2,conclusive_repeat_agreement,,0,0,"within-case unordered repetition pairs, pooled descriptively",fraction
+B3,precision,1,1,1,positive predictions on resolved truth,fraction
+B3,recall,1,1,1,"truth-positive slots, including incomplete and abstaining predictions",fraction
+B3,f1,1,2,2,positive predictions on resolved truth plus truth positives,fraction
+B3,assessment_coverage,0.5,1,2,all planned slots,fraction
+B3,resolved_truth_coverage,0.5,1,2,resolved-truth slots,fraction
+B3,selective_accuracy,1,1,1,resolved-truth slots with a conclusive prediction,fraction
+B3,end_to_end_correct,0.5,1,2,all resolved-truth slots,fraction
+B3,unresolved_rate,0,0,2,all planned slots,fraction
+B3,invalid_rate,0,0,2,all planned slots,fraction
+B3,failed_rate,0.5,1,2,all planned slots,fraction
+B3,unattempted_rate,0,0,2,all planned slots,fraction
+B3,analysis_time_p50,15858.5,,2,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B3,analysis_time_p95,24096.649999999998,,2,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B3,observed_inputTokens,753,,1,issued attempts with a usage value for this field,tokens
+B3,observed_inputTokens_coverage,0.5,1,2,issued attempts including attempts with unknown receipts,fraction
+B3,observed_outputTokens,635,,1,issued attempts with a usage value for this field,tokens
+B3,observed_outputTokens_coverage,0.5,1,2,issued attempts including attempts with unknown receipts,fraction
+B3,observed_totalTokens,1388,,1,issued attempts with a usage value for this field,tokens
+B3,observed_totalTokens_coverage,0.5,1,2,issued attempts including attempts with unknown receipts,fraction
+B3,repeat_agreement,,0,0,"within-case unordered repetition pairs, pooled descriptively",fraction
+B3,conclusive_repeat_agreement,,0,0,"within-case unordered repetition pairs, pooled descriptively",fraction

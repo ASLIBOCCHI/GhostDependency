@@ -1,0 +1,11 @@
+{
+  "name": "ghostdependency-inert-demo",
+  "version": "1.0.0",
+  "private": true,
+  "main": "app.cjs",
+  "dependencies": {
+    "gd-demo-allowed": "1.0.0",
+    "gd-demo-guarded": "1.0.0",
+    "gd-demo-relay": "1.0.0"
+  }
+}

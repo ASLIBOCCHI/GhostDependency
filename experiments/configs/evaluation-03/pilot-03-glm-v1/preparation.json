@@ -1,0 +1,16 @@
+{
+  "schema": "ghostdependency-evaluation-03-pilot-preparation/3",
+  "version": "pilot-03-glm-v1",
+  "benchmarkFreezeSha256": "553d1cfe9ec7467968b9a229cde3710357cdde329b3a7ab33552d8eb92cca19b",
+  "previousPreparationSha256": "83cbfc2cd7f01798d12165150dbb2bf986c5fb6b785efd53276b4ca901620d78",
+  "previousRunSha256": "0a90ef26852a250eb47fd5425ec9e980ee8b6d83d34be3f61b25745b414c1db1",
+  "plans": {
+    "pilot": "a08fbf68cd606e83e34fe19d922be6f4a60695f3868cf51c54a42de02facbd30"
+  },
+  "scopeManifestSha256": "1cef1c129bcbcb555ebd49ffc3b71cf97205bef6b21fb7e88d845eda273c34bc",
+  "sources": {
+    "evaluation-03/pilot-03-glm/design.mjs": "ed59dc5556122b580ace185e29579ced82efbbdeba441251cd6cf25eccbe73a9",
+    "evaluation-03/pilot-03-glm/run.mjs": "68e190a3940f3b06a853ec6b569bb41b80c9c694f1fb5f4b01f3eb785fd2a509",
+    "tests/evaluation-03-pilot-03-glm.test.mjs": "4be6c0008f6b5e76f46f215094fe538ddbee6952dba1f47e5fb40deabedbbf1d"
+  }
+}

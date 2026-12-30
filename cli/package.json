@@ -1,0 +1,13 @@
+{
+  "name": "ghostdependency",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "ghostdependency": "./ghostdependency.mjs" },
+  "engines": { "node": ">=22.8" },
+  "scripts": { "test": "node --test --experimental-test-isolation=none tests/cli.test.mjs tests/taskhub-integration.test.mjs tests/synthetic-project.test.mjs" },
+  "dependencies": {
+    "acorn": "file:vendor/acorn-8.14.0.tgz",
+    "semver": "file:vendor/semver-7.8.5.tgz"
+  }
+}

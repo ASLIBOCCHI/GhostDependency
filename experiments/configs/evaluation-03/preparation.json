@@ -1,0 +1,38 @@
+{
+  "schema": "ghostdependency-evaluation-03-preparation/1",
+  "benchmarkFreezeSha256": "553d1cfe9ec7467968b9a229cde3710357cdde329b3a7ab33552d8eb92cca19b",
+  "historicalComparison": {
+    "experimentId": "evaluation-02",
+    "model": "zr/deepseek-v4.1-flash",
+    "family": "DeepSeek",
+    "runTreeSha256": "d3ce15961c648142c46627bba7c4597f3552814ef796829a80a332e2a2b2c9de"
+  },
+  "analysis": {
+    "seed": 20261221,
+    "draws": 10000,
+    "unit": "application-family"
+  },
+  "liveApproved": false,
+  "plans": {
+    "pilot": "0f74fc8b57ef7b7c7d0caee56704d51c58470f8462c2807864f76478aeb6f737",
+    "held-out": "6c7072181a607e5e2f77d143a0904e625351a2bb6346e2f01e46937a54edf6f1"
+  },
+  "sources": {
+    "experiments/configs/evaluation-03/model-registry.json": "6680a2f876ce250eb1c34f4938d2da12d03da7222e1936d0a8df21baf6c40258",
+    "evaluation-03/design.mjs": "7a35a0bf9b132be23b37121e71b18ac24957bae9215ba911f80e67b80df8ffed",
+    "evaluation-03/execution.mjs": "c0e3f74c5bae1f001095aaef355336c0e4ab0b699acc8fff84da1379421a7bc9",
+    "evaluation-03/recorder.mjs": "1eabc4cc99882315cff4e366e4d42cfdca61e4db183c878abeba7843fbae5c10",
+    "evaluation-03/analysis.mjs": "d569ce93e16522fe1b2b5e33e6b8fb5ff33ac3b9ff2be99497564293f6ca4e06",
+    "evaluation-03/run.mjs": "42ee49681b10cd1ed2d2641064dc2b8f73939a5bc3e21b456467ffa73c800e8a",
+    "monitor-evaluation-03.ps1": "e62474c5c96a75d539050df4e420589ef43578a1782e4a4b7522bd6114d36991",
+    "tests/evaluation-03.test.mjs": "9ecca4482b22ad10731401345129c6892d5eef1d20bd4b294daac4398d10999c",
+    "reports/EVALUATION_03_MODEL_SELECTION_AMENDMENT.md": "2c6b465d8c6e9bc4534fdcae1ed1b7c477c2b5c9ac47d04a178a091da7248b5a",
+    "research/evaluation-03/CROSS_MODEL_PROTOCOL.md": "feda5de3fc1b8869ff7ec6dd4981f276ac9d7b4431c3afac0b005480c0db59b9",
+    "research/evaluation-03/MODEL_CONFIGURATION.md": "2879fe672036b431a641fe1ac7a6858b5e367fc72c364b17b7717df6bf963092",
+    "research/evaluation-03/STATISTICAL_ANALYSIS_PLAN.md": "fc5248d785dc237207a2543a3d147ca5cbbb6631a53cb67aa53845b3a60ac597",
+    "research/evaluation-03/COMPATIBILITY_PILOT_PLAN.md": "6e9af94f73301fe9cc16050e9df0d3d15c5dd33cb70b0475048a2b825e5a7f79",
+    "research/evaluation-03/EXECUTION_GUIDE.md": "beb6d49fe30b62632eab1642535e7f9be4c172330f9448c5d1f312f29b9ce70f",
+    "research/evaluation-03/PROVIDER_TRANSPARENCY.md": "d91b7b2dfef1ebb34ef81c96368d5ffb549af093100af274e53facb4f3517908",
+    "research/evaluation-03/COST_AND_RUNTIME_ESTIMATE.md": "6f8a0ec072eb42bda4318a46a92897cb7b31457e7f46477d568c299fe942f36f"
+  }
+}

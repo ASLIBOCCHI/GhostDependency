@@ -1,0 +1,5 @@
+caseId,family,condition,repetition,attempt,issued,receiptUnknown,httpStatus,reportedModel,finishReason,inputTokens,outputTokens,totalTokens,reasoningTokens,costRupiah,durationMs,retryDelayMs
+d01a,d01,B2,1,1,true,false,200,zr/deepseek-v4.1-flash,length,759,768,1527,597,0,11157,0
+d01a,d01,B3,1,1,true,false,200,zr/deepseek-v4.1-flash,stop,753,635,1388,418,0,6705,0
+d02b,d02,B3,1,1,true,false,,,,,,,,,25012,
+d02b,d02,B2,1,1,true,false,200,zr/deepseek-v4.1-flash,length,935,768,1703,768,0,17495,0

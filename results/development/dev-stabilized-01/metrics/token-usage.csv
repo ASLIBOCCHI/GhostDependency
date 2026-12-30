@@ -1,0 +1,17 @@
+caseId,family,condition,repetition,attempt,issued,receiptUnknown,httpStatus,attemptOutcome,usageReported,startedAt,finishedAt,requestId,error,reportedModel,finishReason,inputTokens,outputTokens,totalTokens,reasoningTokens,costRupiah,durationMs,retryDelayMs
+d01a,d01,B2,1,1,true,false,200,ok,true,2026-12-21T00:57:26.485Z,2026-12-21T00:57:33.647Z,chatcmpl-d6ee390117d272539bad112d,,zr/deepseek-v4.1-flash,stop,759,994,1753,875,0,7162,0
+d01a,d01,B3,1,1,true,false,200,ok,true,2026-12-21T00:57:33.652Z,2026-12-21T00:57:45.393Z,chatcmpl-347fd99a76de7ab58df0756f,,zr/deepseek-v4.1-flash,stop,753,1359,2112,1255,0,11741,0
+d01b,d01,B3,1,1,true,false,200,ok,true,2026-12-21T00:57:45.406Z,2026-12-21T00:57:50.507Z,chatcmpl-e1461d5eae78a8691e2d3357,,zr/deepseek-v4.1-flash,stop,753,549,1302,456,0,5101,0
+d01b,d01,B2,1,1,true,false,200,ok,true,2026-12-21T00:57:50.511Z,2026-12-21T00:57:54.797Z,chatcmpl-5aa087381e18471ec546cda0,,zr/deepseek-v4.1-flash,stop,759,589,1348,481,0,4286,0
+d02a,d02,B2,1,1,true,false,200,ok,true,2026-12-21T00:57:54.804Z,2026-12-21T00:58:00.039Z,chatcmpl-4b16cf3fe7b01174189d38cb,,zr/deepseek-v4.1-flash,stop,935,547,1482,440,0,5234,0
+d02a,d02,B3,1,1,true,false,200,ok,true,2026-12-21T00:58:00.045Z,2026-12-21T00:58:05.429Z,chatcmpl-bf6ae96c5a11963f7706940d,,zr/deepseek-v4.1-flash,stop,926,767,1693,665,0,5384,0
+d02b,d02,B3,1,1,true,false,200,invalid,true,2026-12-21T00:58:05.439Z,2026-12-21T00:58:36.000Z,chatcmpl-4cdff41f39d6d77655fbfc40,,zr/deepseek-v4.1-flash,length,926,1400,2326,1400,0,30566,0
+d02b,d02,B2,1,1,true,false,200,invalid,true,2026-12-21T00:58:36.004Z,2026-12-21T00:59:10.162Z,chatcmpl-e67b405551cb148003f42035,,zr/deepseek-v4.1-flash,length,935,1400,2335,1326,0,34157,0
+d03a,d03,B2,1,1,true,false,200,ok,true,2026-12-21T00:59:10.165Z,2026-12-21T00:59:15.115Z,chatcmpl-1c3acdcd0d6126f9e8666fd7,,zr/deepseek-v4.1-flash,stop,882,639,1521,546,0,4950,0
+d03a,d03,B3,1,1,true,false,200,ok,true,2026-12-21T00:59:15.122Z,2026-12-21T00:59:23.836Z,chatcmpl-0321319ae9a84bc385aa0b5e,,zr/deepseek-v4.1-flash,stop,874,1248,2122,1137,0,8713,0
+d03b,d03,B3,1,1,true,false,200,ok,true,2026-12-21T00:59:23.841Z,2026-12-21T00:59:29.652Z,chatcmpl-93faa8fe7561eac9e6408c92,,zr/deepseek-v4.1-flash,stop,874,809,1683,701,0,5811,0
+d03b,d03,B2,1,1,true,false,200,invalid,true,2026-12-21T00:59:29.655Z,2026-12-21T00:59:47.383Z,chatcmpl-14e652eda67cde0726f7c530,,zr/deepseek-v4.1-flash,length,882,1400,2282,1344,0,17727,0
+d04a,d04,B2,1,1,true,false,200,ok,true,2026-12-21T00:59:47.387Z,2026-12-21T00:59:53.189Z,chatcmpl-73c17e2b20f44125612b76b2,,zr/deepseek-v4.1-flash,stop,990,823,1813,724,0,5801,0
+d04a,d04,B3,1,1,true,false,200,ok,true,2026-12-21T00:59:53.193Z,2026-12-21T00:59:57.656Z,chatcmpl-cadcd002890424bf9951bab9,,zr/deepseek-v4.1-flash,stop,980,602,1582,509,0,4463,0
+d04b,d04,B3,1,1,true,false,200,invalid,true,2026-12-21T00:59:57.661Z,2026-12-21T01:00:10.138Z,chatcmpl-af03ba2e498b0302b8ee744f,,zr/deepseek-v4.1-flash,length,798,1400,2198,1400,0,12477,0
+d04b,d04,B2,1,1,true,false,,failed,false,2026-12-21T01:00:10.145Z,2026-12-21T01:00:45.159Z,,TimeoutError,,,,,,,,35014,

@@ -1,0 +1,10 @@
+{
+  "name": "gd-fixture-auth-helper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic local fixture package for TaskHub demo token verification",
+  "main": "index.cjs",
+  "dependencies": {
+    "gd-fixture-token-utility": "file:../gd-fixture-token-utility"
+  }
+}

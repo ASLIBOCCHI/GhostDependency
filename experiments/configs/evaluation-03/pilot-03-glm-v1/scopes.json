@@ -1,0 +1,20 @@
+{
+  "schema": "ghostdependency-evaluation-03-pilot-scope/1",
+  "version": "pilot-03-glm-v1",
+  "phase": "pilot",
+  "pilotPlanSha256": "a08fbf68cd606e83e34fe19d922be6f4a60695f3868cf51c54a42de02facbd30",
+  "scopes": {
+    "glm-5-3": {
+      "scope": "glm-5-3",
+      "plannedRequests": 24,
+      "models": [
+        {
+          "id": "glm-5-3",
+          "model": "zr/glm-5.3",
+          "maxTokens": 8192,
+          "slots": 24
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+caseId,family,repetition,groundTruth,text,graph,textCorrect,graphCorrect,sameEvidence,textError,graphError
+d03b,d03,1,blocked under the stated conditions,invalid,blocked under the stated conditions,false,true,true,Completion did not finish with a normal stop,
+d04b,d04,1,blocked under the stated conditions,failed,invalid,false,false,true,TimeoutError,Completion did not finish with a normal stop

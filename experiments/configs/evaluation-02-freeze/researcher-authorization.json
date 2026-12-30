@@ -1,0 +1,133 @@
+{
+  "schema": "ghostdependency-v2-researcher-study-lead-authorization/1",
+  "role": "researcher-and-study-lead",
+  "source": "Explicit authorization from the requester in the Codex conversation, transcribed into this administrative receipt",
+  "recordedAtUtc": "2026-12-24T14:10:28.156Z",
+  "authorizationText": [
+    "I hereby provide consolidated researcher and study-lead approval for the existing V2 reconciliation and preflight recommendations.",
+    "Approve retaining the proposed evidence labels in all 14 disputes.",
+    "Approve the supplementary justification records.",
+    "Accept the documented H001 and H002 legacy confirmation exceptions without falsely recording reviewer confirmations.",
+    "Accept the documented calculator-assistance limitations, including unknown case-level coverage.",
+    "Approve the private evidence ledger.",
+    "Approve the scoring package and verified runtime evidence.",
+    "Accept the documented Node 26 normalized replay limitation, while preferring native Node 22.16.0 reproduction if available.",
+    "I also explicitly authorize Benchmark V2 freezing once all mandatory technical and methodological gates are satisfied.",
+    "Do not execute Evaluation-02 or make inference API calls yet."
+  ],
+  "approvals": {
+    "freeze": true,
+    "providerBatch": false,
+    "supplementaryRecords": true,
+    "legacyExceptions": true,
+    "calculatorLimitation": true,
+    "evidenceLedger": true,
+    "scoringPackage": true,
+    "runtimeEvidence": true
+  },
+  "legacyConfirmationExceptions": [
+    "H001",
+    "H002"
+  ],
+  "calculatorCaseCoverage": "unknown",
+  "adjudications": [
+    {
+      "caseId": "H001",
+      "decision": "retain-reference",
+      "e": "U"
+    },
+    {
+      "caseId": "H035",
+      "decision": "retain-reference",
+      "e": "P"
+    },
+    {
+      "caseId": "H036",
+      "decision": "retain-reference",
+      "e": "P"
+    },
+    {
+      "caseId": "H055",
+      "decision": "retain-reference",
+      "e": "P"
+    },
+    {
+      "caseId": "H056",
+      "decision": "retain-reference",
+      "e": "U"
+    },
+    {
+      "caseId": "H074",
+      "decision": "retain-reference",
+      "e": "B"
+    },
+    {
+      "caseId": "H080",
+      "decision": "retain-reference",
+      "e": "B"
+    },
+    {
+      "caseId": "H111",
+      "decision": "retain-reference",
+      "e": "P"
+    },
+    {
+      "caseId": "H112",
+      "decision": "retain-reference",
+      "e": "P"
+    },
+    {
+      "caseId": "H115",
+      "decision": "retain-reference",
+      "e": "B"
+    },
+    {
+      "caseId": "H121",
+      "decision": "retain-reference",
+      "e": "P"
+    },
+    {
+      "caseId": "H137",
+      "decision": "retain-reference",
+      "e": "P"
+    },
+    {
+      "caseId": "H152",
+      "decision": "retain-reference",
+      "e": "P"
+    },
+    {
+      "caseId": "H161",
+      "decision": "retain-reference",
+      "e": "B"
+    }
+  ],
+  "dispositionRationales": "reports/V2_FINAL_RECONCILIATION_STATUS.md",
+  "runtime": {
+    "actualNode": "v26.13.1",
+    "archivedNode": "v22.16.0",
+    "nativeArchivedNodeAvailable": false,
+    "archivedRuntimeStampNormalizedInMemory": true,
+    "reproduction": "identical manifest bytes",
+    "regressionTestsPassed": 21
+  },
+  "approvedInputs": {
+    "lockedReviewSha256": "f62c1ace4493868277077464d959bd5b75e76acc6edc025845803872ccf64073",
+    "supplementarySha256": "0342f21c1881471d085fd9f35e25556315faed5b6ce6af0fb26d2f741dbdcfc5",
+    "evidenceSha256": "e1198b3d7c73b1955b78ab63d2e24ee2e5efd7587be72ddcbd0b3952493cb332",
+    "runtimeSha256": "b2212e59883ef9fbfe6a6c509a8d2dd16142a2195a23fcad35d6528b0b6bccf8",
+    "submissionSha256": {
+      "reviewer-a": "2e22a11c6e441f5cb8ac73e189717d5e3a5e4928be0df7f28ecc481f91acde4e",
+      "reviewer-b": "529813e4ca7a86e41d358ca2d08d787e0eac3505343bef5309bca41e71733305"
+    },
+    "scoringFiles": {
+      "benchmark-v2/scoring.mjs": "ecabaa12f3d6c3d4c0fcca28448bb2f4031df8980fb9e003134a72f7c87b650c",
+      "benchmark-v2/scoring-records.mjs": "898cfc7cbb027ccd481b29f7b6d11a0bad72fe84b77d83e81b6c43d20a58ba9b",
+      "tests/v2-scoring.test.mjs": "359979e745a53a3a783cbaf2433873b57712b7df505c2f52e1f6cddee3d03eb6",
+      "reports/v2-metric-specification.md": "f4adf0371d643f9f47e02cba74f1ca360aa3ff5fe1b8b12de50c0874cc6fda06",
+      "reports/V2_RECORDER_SCORER_REHEARSAL.md": "be8e00dc01c3deaf51ef099dafdb188454529685a4f8fc3034bfe658da5ac840",
+      ".work/recorder-eTShIf/rehearsal-metrics.json": "4e89a6e15065fe685709e96ed22044296fdd674005befa12be2ec0c71b0722ce",
+      ".work/recorder-Il4c8x/rehearsal-metrics.json": "4e89a6e15065fe685709e96ed22044296fdd674005befa12be2ec0c71b0722ce"
+    }
+  }
+}

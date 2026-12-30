@@ -1,0 +1,20 @@
+{
+  "schema": "ghostdependency-evaluation-03-pilot-preparation/3",
+  "version": "pilot-02-scoped-v1",
+  "benchmarkFreezeSha256": "553d1cfe9ec7467968b9a229cde3710357cdde329b3a7ab33552d8eb92cca19b",
+  "originalPilot02PreparationSha256": "2ad55127bcffef6097eb6a7815706a0266d52270b1b6526b3459c36c0572ef43",
+  "parentPreparationSha256": "ad49f56e7f1710db0bc6e4668c789bde3f2a3ae51157663e3ada402b4c138599",
+  "plans": {
+    "pilot": "24d35d40fbf355e0bc83b3aed9e9d063ea4eb626204cc47dc7a3fa5f5b3144a9"
+  },
+  "scopeManifestSha256": "078deda087d44b64ec0cd19481df49568ade65d25ad45c9a89c0ca3587a14b99",
+  "sources": {
+    "evaluation-03/pilot-02-scoped/design.mjs": "dca61e7604d02dd088a2c1b1e488e30c7cc872505a926b798d46e2487ff15455",
+    "evaluation-03/pilot-02-scoped/execute.mjs": "be6e49649b418fda2e31d6429a041ab7542cee8805bfacb287da15149a7a0d42",
+    "evaluation-03/pilot-02-scoped/run.mjs": "4ae46644c4a67cfa5770c27b3512f48e501049225969c7702af0d8ed0cf0d071",
+    "evaluation-03/pilot-02-scoped/monitor.ps1": "1bb836a537630130fba26cc2629fae8abf797d5ce7063c24a983558a0ff586a4",
+    "tests/evaluation-03-pilot-02-scoped.test.mjs": "f5536b3eaf77eba1ea7532849a7e6e3ef6540025ea5dc363e53bb82cab451f16",
+    "src/evaluation/checkpoint.mjs": "0f4aaeb8745f17b713e6f9286978a6e655e7088e2d53561bb93924945a9f04cd",
+    "src/llm/provider.mjs": "ad0c8b1db7a17efcef941075062802f426b7b524a6db2d106e9db89cb4ac0778"
+  }
+}

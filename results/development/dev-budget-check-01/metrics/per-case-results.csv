@@ -1,0 +1,13 @@
+caseId,family,condition,repetition,groundTruth,prediction,status,evidenceIds,endToEndCorrect,conclusive,decisionMs,evidenceMs,representationMs,requestBytes,error
+d02b,d02,B0,1,blocked under the stated conditions,potentially triggerable,ok,N2 N4,false,true,0.31569999999999254,6.439700000000002,1.6345999999999918,,
+d02b,d02,B1,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N2 N3 N7 E7 E8 N5,true,true,0.9021999999999935,6.439700000000002,1.6345999999999918,,
+d03b,d03,B0,1,blocked under the stated conditions,potentially triggerable,ok,N2 N4,false,true,0.04460000000000264,5.484499999999997,0.2179000000000002,,
+d03b,d03,B1,1,blocked under the stated conditions,unresolved,ok,N1 N2 N3 N6,false,false,0.07059999999999889,5.484499999999997,0.2179000000000002,,
+d04a,d04,B0,1,unresolved,potentially triggerable,ok,N2 N4,,true,0.4052999999999969,6.898399999999995,0.23120000000000118,,
+d04a,d04,B1,1,unresolved,unresolved,ok,N1 N2 N3 N7,,false,0.24269999999999925,6.898399999999995,0.23120000000000118,,
+d02b,d02,B2,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N2 N5 N6 N7 E7 E8,true,true,11040,6.439700000000002,1.6345999999999918,2279,
+d02b,d02,B3,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N2 N5 N6 N7 E7 E8 E9,true,true,18539,6.439700000000002,1.6345999999999918,2234,
+d03b,d03,B3,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N2 N3 N4 N5 N6 N7 E5 E6 E7 E8,true,true,6284,5.484499999999997,0.2179000000000002,2021,
+d03b,d03,B2,1,blocked under the stated conditions,blocked under the stated conditions,ok,N1 N2 N3 N4 N6 N7 E1 E5 E6 E8,true,true,9145,5.484499999999997,0.2179000000000002,2061,
+d04a,d04,B2,1,unresolved,blocked under the stated conditions,ok,N1 N2 N3 N4 N7 N8 E1 E2 E3 E6 E7 E8,,true,9995,6.898399999999995,0.23120000000000118,2439,
+d04a,d04,B3,1,unresolved,,invalid,,,false,19376,6.898399999999995,0.23120000000000118,2389,Completion did not finish with a normal stop

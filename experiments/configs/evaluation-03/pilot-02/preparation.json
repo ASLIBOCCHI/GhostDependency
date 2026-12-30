@@ -1,0 +1,19 @@
+{
+  "schema": "ghostdependency-evaluation-03-pilot-preparation/2",
+  "experimentId": "evaluation-03",
+  "pilotVersion": "pilot-02",
+  "benchmarkFreezeSha256": "553d1cfe9ec7467968b9a229cde3710357cdde329b3a7ab33552d8eb92cca19b",
+  "parentPreparationSha256": "ad49f56e7f1710db0bc6e4668c789bde3f2a3ae51157663e3ada402b4c138599",
+  "firstSummarySha256": "19c2172c085cd72c31d862ab1ab014c72591f1e507210e03b1ce6bd0d6c582fc",
+  "plans": {
+    "pilot": "24d35d40fbf355e0bc83b3aed9e9d063ea4eb626204cc47dc7a3fa5f5b3144a9"
+  },
+  "sources": {
+    "evaluation-03/pilot-02/accounting.mjs": "f9be171e4f1373426e16f0c78729e1eb681f7d59ce376d5a27eab9f853109fd2",
+    "evaluation-03/pilot-02/design.mjs": "7040ef85deacd71356f4fb6e5e8d1f4033200b16920221e64b8475a13d35066d",
+    "evaluation-03/pilot-02/observe.mjs": "acd9596567d992bd8edb2bd739c2359f5d19f06080d615d4f197d2a9e5337a36",
+    "evaluation-03/pilot-02/run.mjs": "78ef6abec8761f67c306168ba9c6670a4843c0066a37950b5ce7628e2168214b",
+    "evaluation-03/pilot-02/monitor.ps1": "ccc71f54508e6950b0c379147c00bd60d4028b82a0b32c7abb073cdf9c42874f",
+    "tests/evaluation-03-pilot-02.test.mjs": "011f808ba33332eb63fa042a27bc6ff952de236531dc20ef66102ca4e785adb9"
+  }
+}

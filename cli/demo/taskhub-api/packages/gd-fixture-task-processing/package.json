@@ -1,0 +1,10 @@
+{
+  "name": "gd-fixture-task-processing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic local fixture package for TaskHub task input processing",
+  "main": "index.cjs",
+  "dependencies": {
+    "gd-fixture-parser-utility": "file:../gd-fixture-parser-utility"
+  }
+}

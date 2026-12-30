@@ -1,0 +1,7 @@
+{
+  "name": "gd-fixture-parser-utility",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic local fixture package for harmless task text parsing",
+  "main": "index.cjs"
+}

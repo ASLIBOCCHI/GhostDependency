@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 387" width="920" height="387" role="img" aria-labelledby="title desc">
+<title id="title">Assessment accuracy and coverage</title><desc id="desc">Synthetic development run · 8 cases · 4 families. Denominator: all slots with independently resolved ground truth. Labels show exact counts.</desc>
+<rect width="920" height="387" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172535">
+<text x="30" y="45" font-size="29" font-weight="700">Assessment accuracy and coverage</text>
+<text x="30" y="75" font-size="16">Synthetic development run · 8 cases · 4 families</text>
+<line x1="244" y1="104" x2="244" y2="282" stroke="#CFD7DE"/><text x="244" y="302" text-anchor="middle" font-size="13">0%</text>
+<line x1="350" y1="104" x2="350" y2="282" stroke="#CFD7DE"/><text x="350" y="302" text-anchor="middle" font-size="13">20%</text>
+<line x1="456" y1="104" x2="456" y2="282" stroke="#CFD7DE"/><text x="456" y="302" text-anchor="middle" font-size="13">40%</text>
+<line x1="562" y1="104" x2="562" y2="282" stroke="#CFD7DE"/><text x="562" y="302" text-anchor="middle" font-size="13">60%</text>
+<line x1="668" y1="104" x2="668" y2="282" stroke="#CFD7DE"/><text x="668" y="302" text-anchor="middle" font-size="13">80%</text>
+<line x1="774" y1="104" x2="774" y2="282" stroke="#CFD7DE"/><text x="774" y="302" text-anchor="middle" font-size="13">100%</text>
+<text x="30" y="140" font-size="17" font-weight="650">B0 · Advisory matching</text>
+<rect x="244" y="124" width="227.14285714285714" height="19" rx="2" fill="#23776F"/><text x="478.1428571428571" y="138" font-size="14">3/7</text>
+<rect x="244" y="151" width="530" height="19" rx="2" fill="#674B90"/><text x="781" y="165" font-size="14">7/7</text>
+<text x="30" y="225" font-size="17" font-weight="650">B1 · Static evidence</text>
+<rect x="244" y="209" width="302.85714285714283" height="19" rx="2" fill="#23776F"/><text x="553.8571428571429" y="223" font-size="14">4/7</text>
+<rect x="244" y="236" width="302.85714285714283" height="19" rx="2" fill="#674B90"/><text x="553.8571428571429" y="250" font-size="14">4/7</text>
+<rect x="30" y="326" width="16" height="16" rx="2" fill="#23776F"/><text x="53" y="338" font-size="15">Correct assessments</text>
+<rect x="405" y="326" width="16" height="16" rx="2" fill="#674B90"/><text x="428" y="338" font-size="15">Conclusive assessments</text>
+<text x="30" y="368" font-size="13">Denominator: all slots with independently resolved ground truth. Labels show exact counts.</text>
+</g>
+</svg>

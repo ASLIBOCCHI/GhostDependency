@@ -1,0 +1,2 @@
+reference,treatment,pairs,resolvedPairs,resolvedFamilies,treatmentOnlyCorrect,referenceOnlyCorrect,correctRateDifference,coverageDifference,lower95,upper95
+B0,B1,8,7,4,2,1,0.14285714285714285,-0.5,,

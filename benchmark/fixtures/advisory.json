@@ -1,0 +1,8 @@
+{
+  "id": "GD-SYN-001",
+  "synthetic": true,
+  "package": "gd-synthetic-palette",
+  "range": ">=1.0.0 <2.0.0",
+  "operation": "preview",
+  "condition": "The preview operation returns the preview-stamp marker only when passed the exact string blue in a matching installed version. The behavior of interest is observing that marker through the public handler."
+}

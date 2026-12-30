@@ -1,0 +1,73 @@
+condition,truth,prediction,count,rowDenominator,conditionDenominator
+B0,potentially triggerable,potentially triggerable,0,0,3
+B0,potentially triggerable,blocked under the stated conditions,0,0,3
+B0,potentially triggerable,unresolved,0,0,3
+B0,potentially triggerable,invalid,0,0,3
+B0,potentially triggerable,failed,0,0,3
+B0,potentially triggerable,unattempted,0,0,3
+B0,blocked under the stated conditions,potentially triggerable,2,2,3
+B0,blocked under the stated conditions,blocked under the stated conditions,0,2,3
+B0,blocked under the stated conditions,unresolved,0,2,3
+B0,blocked under the stated conditions,invalid,0,2,3
+B0,blocked under the stated conditions,failed,0,2,3
+B0,blocked under the stated conditions,unattempted,0,2,3
+B0,unresolved,potentially triggerable,1,1,3
+B0,unresolved,blocked under the stated conditions,0,1,3
+B0,unresolved,unresolved,0,1,3
+B0,unresolved,invalid,0,1,3
+B0,unresolved,failed,0,1,3
+B0,unresolved,unattempted,0,1,3
+B1,potentially triggerable,potentially triggerable,0,0,3
+B1,potentially triggerable,blocked under the stated conditions,0,0,3
+B1,potentially triggerable,unresolved,0,0,3
+B1,potentially triggerable,invalid,0,0,3
+B1,potentially triggerable,failed,0,0,3
+B1,potentially triggerable,unattempted,0,0,3
+B1,blocked under the stated conditions,potentially triggerable,0,2,3
+B1,blocked under the stated conditions,blocked under the stated conditions,1,2,3
+B1,blocked under the stated conditions,unresolved,1,2,3
+B1,blocked under the stated conditions,invalid,0,2,3
+B1,blocked under the stated conditions,failed,0,2,3
+B1,blocked under the stated conditions,unattempted,0,2,3
+B1,unresolved,potentially triggerable,0,1,3
+B1,unresolved,blocked under the stated conditions,0,1,3
+B1,unresolved,unresolved,1,1,3
+B1,unresolved,invalid,0,1,3
+B1,unresolved,failed,0,1,3
+B1,unresolved,unattempted,0,1,3
+B2,potentially triggerable,potentially triggerable,0,0,3
+B2,potentially triggerable,blocked under the stated conditions,0,0,3
+B2,potentially triggerable,unresolved,0,0,3
+B2,potentially triggerable,invalid,0,0,3
+B2,potentially triggerable,failed,0,0,3
+B2,potentially triggerable,unattempted,0,0,3
+B2,blocked under the stated conditions,potentially triggerable,0,2,3
+B2,blocked under the stated conditions,blocked under the stated conditions,2,2,3
+B2,blocked under the stated conditions,unresolved,0,2,3
+B2,blocked under the stated conditions,invalid,0,2,3
+B2,blocked under the stated conditions,failed,0,2,3
+B2,blocked under the stated conditions,unattempted,0,2,3
+B2,unresolved,potentially triggerable,0,1,3
+B2,unresolved,blocked under the stated conditions,1,1,3
+B2,unresolved,unresolved,0,1,3
+B2,unresolved,invalid,0,1,3
+B2,unresolved,failed,0,1,3
+B2,unresolved,unattempted,0,1,3
+B3,potentially triggerable,potentially triggerable,0,0,3
+B3,potentially triggerable,blocked under the stated conditions,0,0,3
+B3,potentially triggerable,unresolved,0,0,3
+B3,potentially triggerable,invalid,0,0,3
+B3,potentially triggerable,failed,0,0,3
+B3,potentially triggerable,unattempted,0,0,3
+B3,blocked under the stated conditions,potentially triggerable,0,2,3
+B3,blocked under the stated conditions,blocked under the stated conditions,2,2,3
+B3,blocked under the stated conditions,unresolved,0,2,3
+B3,blocked under the stated conditions,invalid,0,2,3
+B3,blocked under the stated conditions,failed,0,2,3
+B3,blocked under the stated conditions,unattempted,0,2,3
+B3,unresolved,potentially triggerable,0,1,3
+B3,unresolved,blocked under the stated conditions,0,1,3
+B3,unresolved,unresolved,0,1,3
+B3,unresolved,invalid,1,1,3
+B3,unresolved,failed,0,1,3
+B3,unresolved,unattempted,0,1,3

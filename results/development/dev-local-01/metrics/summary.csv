@@ -1,0 +1,27 @@
+condition,metric,value,numerator,denominator,population,unit
+B0,precision,0.42857142857142855,3,7,positive predictions on resolved truth,fraction
+B0,recall,1,3,3,"truth-positive slots, including incomplete and abstaining predictions",fraction
+B0,f1,0.6,6,10,positive predictions on resolved truth plus truth positives,fraction
+B0,assessment_coverage,1,8,8,all planned slots,fraction
+B0,resolved_truth_coverage,1,7,7,resolved-truth slots,fraction
+B0,selective_accuracy,0.42857142857142855,3,7,resolved-truth slots with a conclusive prediction,fraction
+B0,end_to_end_correct,0.42857142857142855,3,7,all resolved-truth slots,fraction
+B0,unresolved_rate,0,0,8,all planned slots,fraction
+B0,invalid_rate,0,0,8,all planned slots,fraction
+B0,failed_rate,0,0,8,all planned slots,fraction
+B0,unattempted_rate,0,0,8,all planned slots,fraction
+B0,analysis_time_p50,0.03119999999999834,,8,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B0,analysis_time_p95,0.20881000000000813,,8,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B1,precision,1,2,2,positive predictions on resolved truth,fraction
+B1,recall,0.6666666666666666,2,3,"truth-positive slots, including incomplete and abstaining predictions",fraction
+B1,f1,0.8,4,5,positive predictions on resolved truth plus truth positives,fraction
+B1,assessment_coverage,0.5,4,8,all planned slots,fraction
+B1,resolved_truth_coverage,0.5714285714285714,4,7,resolved-truth slots,fraction
+B1,selective_accuracy,1,4,4,resolved-truth slots with a conclusive prediction,fraction
+B1,end_to_end_correct,0.5714285714285714,4,7,all resolved-truth slots,fraction
+B1,unresolved_rate,0.5,4,8,all planned slots,fraction
+B1,invalid_rate,0,0,8,all planned slots,fraction
+B1,failed_rate,0,0,8,all planned slots,fraction
+B1,unattempted_rate,0,0,8,all planned slots,fraction
+B1,analysis_time_p50,0.0589999999999975,,8,slots with a measured decision time; LLM includes request and scheduled retry time,ms
+B1,analysis_time_p95,0.48397499999999505,,8,slots with a measured decision time; LLM includes request and scheduled retry time,ms

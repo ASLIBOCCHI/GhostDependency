@@ -1,0 +1,10 @@
+{
+  "name": "gd-fixture-export-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic local fixture package for TaskHub task exports",
+  "main": "index.cjs",
+  "dependencies": {
+    "gd-fixture-format-utility": "file:../gd-fixture-format-utility"
+  }
+}

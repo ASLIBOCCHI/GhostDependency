@@ -1,0 +1,6 @@
+{
+  "entryPoint": "handle",
+  "inputs": ["blue", "red", "BLUE", "green"],
+  "marker": "preview-stamp",
+  "conditions": "The caller chooses exactly one of the listed input strings and invokes the public handler. Installed packages, source and deployment settings are outside caller control."
+}

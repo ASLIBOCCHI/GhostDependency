@@ -1,0 +1,17 @@
+caseId,family,condition,truth,planned,attempted,outcomes,pairs,agree,conclusivePairs,conclusiveAgree
+d01a,d01,B2,potentially triggerable,1,1,potentially triggerable,0,0,0,0
+d01a,d01,B3,potentially triggerable,1,1,potentially triggerable,0,0,0,0
+d01b,d01,B3,blocked under the stated conditions,1,1,blocked under the stated conditions,0,0,0,0
+d01b,d01,B2,blocked under the stated conditions,1,1,blocked under the stated conditions,0,0,0,0
+d02a,d02,B2,potentially triggerable,1,1,potentially triggerable,0,0,0,0
+d02a,d02,B3,potentially triggerable,1,1,potentially triggerable,0,0,0,0
+d02b,d02,B3,blocked under the stated conditions,1,1,invalid,0,0,0,0
+d02b,d02,B2,blocked under the stated conditions,1,1,invalid,0,0,0,0
+d03a,d03,B2,potentially triggerable,1,1,potentially triggerable,0,0,0,0
+d03a,d03,B3,potentially triggerable,1,1,potentially triggerable,0,0,0,0
+d03b,d03,B3,blocked under the stated conditions,1,1,blocked under the stated conditions,0,0,0,0
+d03b,d03,B2,blocked under the stated conditions,1,1,invalid,0,0,0,0
+d04a,d04,B2,unresolved,1,1,blocked under the stated conditions,0,0,0,0
+d04a,d04,B3,unresolved,1,1,blocked under the stated conditions,0,0,0,0
+d04b,d04,B3,blocked under the stated conditions,1,1,invalid,0,0,0,0
+d04b,d04,B2,blocked under the stated conditions,1,1,failed,0,0,0,0
